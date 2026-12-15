@@ -1,0 +1,15 @@
+# Configurações locais do editor
+.vscode/
+.idea/
+
+# Arquivos temporários
+*.tmp
+*.log
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Dependências e configurações privadas
+node_modules/
+.env
